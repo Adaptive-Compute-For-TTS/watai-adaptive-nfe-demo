@@ -1,0 +1,4008 @@
+{
+  "schema": "watai-recorded-demo-v1",
+  "snapshot": "2026-11-30",
+  "patchSeconds": 0.16,
+  "defaultCase": "p004-42",
+  "model": {
+    "inputs": 10,
+    "members": 3,
+    "architecture": [
+      10,
+      64,
+      32,
+      9
+    ],
+    "supportedBudgets": [
+      4,
+      8,
+      16,
+      32
+    ],
+    "threshold": 0.95,
+    "calibrated": false,
+    "modelSha256": "9c40f2e57c2e3cf7beecfab1fdc2deae6fa74bf56ca82d8c033c085aae50a9db",
+    "checkpoint": "dots-studio/dots.tts-soar@2f9b3e18d70d670d4c701da2dc55ded5755815ce",
+    "precision": "float16"
+  },
+  "cases": [
+    {
+      "id": "p010-42",
+      "promptId": "p010",
+      "seed": 42,
+      "text": "Your total comes to $42.75.",
+      "group": "Development prompt",
+      "policies": [
+        {
+          "id": "fixed_32",
+          "label": "Fixed 32",
+          "audio": "assets/audio/cc7e529bf26a3179304a0d956f34773047066711b60a1471e0da5a10395d0527.wav",
+          "waveformSha256": "cc7e529bf26a3179304a0d956f34773047066711b60a1471e0da5a10395d0527",
+          "fileSha256": "4267b2f1ca4ed08caec139f523bc92cd05e3684ff1d2b070bc86de27eb6a5958",
+          "patches": 22,
+          "duration": 3.52,
+          "evaluations": 704,
+          "schedule": [
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32
+          ],
+          "switches": 0,
+          "wer": 0.0,
+          "naturalness": 3.886003255844116,
+          "humanQuality": null,
+          "decisions": []
+        },
+        {
+          "id": "adaptive",
+          "label": "Adaptive",
+          "audio": "assets/audio/039bbf10505744b6d281973725dd309ce846726e907e76db4e26474eacf36415.wav",
+          "waveformSha256": "039bbf10505744b6d281973725dd309ce846726e907e76db4e26474eacf36415",
+          "fileSha256": "427f9d873d0d32c1a9d28c15f24319749d88d1e980b45a7f2c06f8785ebdf3e6",
+          "patches": 21,
+          "duration": 3.36,
+          "evaluations": 408,
+          "schedule": [
+            32,
+            32,
+            32,
+            16,
+            32,
+            16,
+            16,
+            32,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            8
+          ],
+          "switches": 6,
+          "wer": 0.0,
+          "naturalness": 3.847134828567505,
+          "humanQuality": null,
+          "decisions": [
+            {
+              "patchIndex": 0,
+              "nfe": 32,
+              "scores": {
+                "4": 0.1122860634837124,
+                "8": 0.837209285881404,
+                "16": 0.9444740723440535,
+                "32": 0.9875002854716518
+              },
+              "outsideRange": false,
+              "reason": "NFE 32 is the smallest supported budget with pass estimate 0.9875 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 1,
+              "nfe": 32,
+              "scores": {
+                "4": 0.17269164881472246,
+                "8": 0.8458235151184308,
+                "16": 0.944809752080937,
+                "32": 0.9845397425884483
+              },
+              "outsideRange": false,
+              "reason": "NFE 32 is the smallest supported budget with pass estimate 0.9845 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 2,
+              "nfe": 32,
+              "scores": {
+                "4": 0.18208044636108456,
+                "8": 0.8079357501643413,
+                "16": 0.9416499140954024,
+                "32": 0.983722463004991
+              },
+              "outsideRange": false,
+              "reason": "NFE 32 is the smallest supported budget with pass estimate 0.9837 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 3,
+              "nfe": 16,
+              "scores": {
+                "4": 0.23215299972259426,
+                "8": 0.8432223003583479,
+                "16": 0.953112717677523,
+                "32": 0.9833225865019298
+              },
+              "outsideRange": false,
+              "reason": "NFE 16 is the smallest supported budget with pass estimate 0.9531 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 4,
+              "nfe": 32,
+              "scores": {
+                "4": 0.1881876653396556,
+                "8": 0.8483447229552968,
+                "16": 0.9465836652854881,
+                "32": 0.9836511688943913
+              },
+              "outsideRange": false,
+              "reason": "NFE 32 is the smallest supported budget with pass estimate 0.9837 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 5,
+              "nfe": 16,
+              "scores": {
+                "4": 0.18311249846550423,
+                "8": 0.8494340465441974,
+                "16": 0.9527024439011206,
+                "32": 0.9854393708698588
+              },
+              "outsideRange": false,
+              "reason": "NFE 16 is the smallest supported budget with pass estimate 0.9527 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 6,
+              "nfe": 16,
+              "scores": {
+                "4": 0.25129321856240416,
+                "8": 0.8735994337264451,
+                "16": 0.9539185885381771,
+                "32": 0.9833766547427985
+              },
+              "outsideRange": false,
+              "reason": "NFE 16 is the smallest supported budget with pass estimate 0.9539 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 7,
+              "nfe": 32,
+              "scores": {
+                "4": 0.22656021179029576,
+                "8": 0.8757498038974111,
+                "16": 0.9490099298102508,
+                "32": 0.983777889779241
+              },
+              "outsideRange": false,
+              "reason": "NFE 32 is the smallest supported budget with pass estimate 0.9838 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 8,
+              "nfe": 16,
+              "scores": {
+                "4": 0.17958458069767655,
+                "8": 0.8521822488746459,
+                "16": 0.9570034968261708,
+                "32": 0.9864134611656201
+              },
+              "outsideRange": false,
+              "reason": "NFE 16 is the smallest supported budget with pass estimate 0.9570 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 9,
+              "nfe": 16,
+              "scores": {
+                "4": 0.26886365423418357,
+                "8": 0.8453738841387749,
+                "16": 0.9588841362802015,
+                "32": 0.9835253200835874
+              },
+              "outsideRange": false,
+              "reason": "NFE 16 is the smallest supported budget with pass estimate 0.9589 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 10,
+              "nfe": 16,
+              "scores": {
+                "4": 0.45428867781571514,
+                "8": 0.8704501515156244,
+                "16": 0.9546510734597815,
+                "32": 0.9808652822220792
+              },
+              "outsideRange": false,
+              "reason": "NFE 16 is the smallest supported budget with pass estimate 0.9547 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 11,
+              "nfe": 16,
+              "scores": {
+                "4": 0.2794077166490093,
+                "8": 0.8699635689389537,
+                "16": 0.9590951377977177,
+                "32": 0.9842266304744403
+              },
+              "outsideRange": false,
+              "reason": "NFE 16 is the smallest supported budget with pass estimate 0.9591 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 12,
+              "nfe": 16,
+              "scores": {
+                "4": 0.3000560983995471,
+                "8": 0.885237192942732,
+                "16": 0.9604671154363466,
+                "32": 0.9837243443792211
+              },
+              "outsideRange": false,
+              "reason": "NFE 16 is the smallest supported budget with pass estimate 0.9605 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 13,
+              "nfe": 16,
+              "scores": {
+                "4": 0.37854557341861955,
+                "8": 0.89403480346762,
+                "16": 0.955772643434741,
+                "32": 0.9815893211818115
+              },
+              "outsideRange": false,
+              "reason": "NFE 16 is the smallest supported budget with pass estimate 0.9558 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 14,
+              "nfe": 16,
+              "scores": {
+                "4": 0.36999657014778836,
+                "8": 0.8966562261936143,
+                "16": 0.9541485426306213,
+                "32": 0.9824167110795577
+              },
+              "outsideRange": false,
+              "reason": "NFE 16 is the smallest supported budget with pass estimate 0.9541 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 15,
+              "nfe": 16,
+              "scores": {
+                "4": 0.26430383344555214,
+                "8": 0.8511842180971162,
+                "16": 0.9652278915307976,
+                "32": 0.986006502710388
+              },
+              "outsideRange": false,
+              "reason": "NFE 16 is the smallest supported budget with pass estimate 0.9652 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 16,
+              "nfe": 16,
+              "scores": {
+                "4": 0.5011893493891146,
+                "8": 0.9044632046270049,
+                "16": 0.9582378174712288,
+                "32": 0.9813434036605129
+              },
+              "outsideRange": false,
+              "reason": "NFE 16 is the smallest supported budget with pass estimate 0.9582 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 17,
+              "nfe": 16,
+              "scores": {
+                "4": 0.4683753762842742,
+                "8": 0.9152455601379407,
+                "16": 0.96381596679033,
+                "32": 0.982820279658512
+              },
+              "outsideRange": false,
+              "reason": "NFE 16 is the smallest supported budget with pass estimate 0.9638 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 18,
+              "nfe": 16,
+              "scores": {
+                "4": 0.6147815587208814,
+                "8": 0.9288071191426831,
+                "16": 0.9647032125092072,
+                "32": 0.9815364328776596
+              },
+              "outsideRange": false,
+              "reason": "NFE 16 is the smallest supported budget with pass estimate 0.9647 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 19,
+              "nfe": 16,
+              "scores": {
+                "4": 0.6940655434261607,
+                "8": 0.94645335231024,
+                "16": 0.974495473851985,
+                "32": 0.9835456516106998
+              },
+              "outsideRange": false,
+              "reason": "NFE 16 is the smallest supported budget with pass estimate 0.9745 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 20,
+              "nfe": 8,
+              "scores": {
+                "4": 0.8688887290214972,
+                "8": 0.9741952255825997,
+                "16": 0.98561591868229,
+                "32": 0.9889990397207719
+              },
+              "outsideRange": false,
+              "reason": "NFE 8 is the smallest supported budget with pass estimate 0.9742 >= preset 0.9500; this is uncalibrated research selection."
+            }
+          ]
+        },
+        {
+          "id": "native_default_10",
+          "label": "Native 10",
+          "audio": "assets/audio/cf06de152f61a171199813279194bbaef5c4d939f7fda26326a81af22bc36122.wav",
+          "waveformSha256": "cf06de152f61a171199813279194bbaef5c4d939f7fda26326a81af22bc36122",
+          "fileSha256": "3a7211ba198c3576d6a3b51a61b9e8a460c5e2840a16de84ced537acf6c9aad6",
+          "patches": 22,
+          "duration": 3.52,
+          "evaluations": 220,
+          "schedule": [
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "switches": 0,
+          "wer": 0.0,
+          "naturalness": 4.015122890472412,
+          "humanQuality": null,
+          "decisions": []
+        },
+        {
+          "id": "fixed_4",
+          "label": "Fixed 4",
+          "audio": "assets/audio/4a4314bed6f370aeeb69b9f3ff04ecfd2c120fd60604b34b066143ebacca7f81.wav",
+          "waveformSha256": "4a4314bed6f370aeeb69b9f3ff04ecfd2c120fd60604b34b066143ebacca7f81",
+          "fileSha256": "50b6ebdf902926d68c1323590d7e08e67b851a75e9f36674a15d9986daea2430",
+          "patches": 22,
+          "duration": 3.52,
+          "evaluations": 88,
+          "schedule": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "switches": 0,
+          "wer": 0.0,
+          "naturalness": 3.2467665672302246,
+          "humanQuality": null,
+          "decisions": []
+        }
+      ]
+    },
+    {
+      "id": "p004-42",
+      "promptId": "p004",
+      "seed": 42,
+      "text": "After the meeting ended, she packed her notes into a canvas bag and caught the last bus downtown.",
+      "group": "Development prompt",
+      "policies": [
+        {
+          "id": "fixed_32",
+          "label": "Fixed 32",
+          "audio": "assets/audio/90f959baba0857997b2d15914e01801b8b22e80ac0c4aae0fa45221952c884fe.wav",
+          "waveformSha256": "90f959baba0857997b2d15914e01801b8b22e80ac0c4aae0fa45221952c884fe",
+          "fileSha256": "df46abefb6d2909c21430bb6216e7926c54d36b7742b2ee00205906c942cac10",
+          "patches": 40,
+          "duration": 6.4,
+          "evaluations": 1280,
+          "schedule": [
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32
+          ],
+          "switches": 0,
+          "wer": 0.0,
+          "naturalness": 4.156406879425049,
+          "humanQuality": null,
+          "decisions": []
+        },
+        {
+          "id": "adaptive",
+          "label": "Adaptive",
+          "audio": "assets/audio/db92ad523c10a1e6280ae645880584b31468b2886a91831792a7e3765ca01aee.wav",
+          "waveformSha256": "db92ad523c10a1e6280ae645880584b31468b2886a91831792a7e3765ca01aee",
+          "fileSha256": "5851dad06b50e4a41ebc7697e5dc35f4ca00c19233e1dff973ab3a1125ccb758",
+          "patches": 40,
+          "duration": 6.4,
+          "evaluations": 376,
+          "schedule": [
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            8,
+            16,
+            8,
+            16,
+            16,
+            8,
+            8,
+            8,
+            8,
+            8,
+            4,
+            4,
+            8,
+            8,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "switches": 8,
+          "wer": 0.0,
+          "naturalness": 4.096561431884766,
+          "humanQuality": null,
+          "decisions": [
+            {
+              "patchIndex": 0,
+              "nfe": 16,
+              "scores": {
+                "4": 0.680088684329549,
+                "8": 0.9081834100801819,
+                "16": 0.9577280490723075,
+                "32": 0.9814411144541867
+              },
+              "outsideRange": false,
+              "reason": "NFE 16 is the smallest supported budget with pass estimate 0.9577 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 1,
+              "nfe": 16,
+              "scores": {
+                "4": 0.7495330196221553,
+                "8": 0.9117215886520208,
+                "16": 0.956628092954988,
+                "32": 0.9780642829150007
+              },
+              "outsideRange": false,
+              "reason": "NFE 16 is the smallest supported budget with pass estimate 0.9566 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 2,
+              "nfe": 16,
+              "scores": {
+                "4": 0.7228772250186587,
+                "8": 0.9022717272379759,
+                "16": 0.9598877292093748,
+                "32": 0.9785769855868741
+              },
+              "outsideRange": false,
+              "reason": "NFE 16 is the smallest supported budget with pass estimate 0.9599 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 3,
+              "nfe": 16,
+              "scores": {
+                "4": 0.7558349775276062,
+                "8": 0.9133451853344593,
+                "16": 0.9630018008672017,
+                "32": 0.9793526830139374
+              },
+              "outsideRange": false,
+              "reason": "NFE 16 is the smallest supported budget with pass estimate 0.9630 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 4,
+              "nfe": 16,
+              "scores": {
+                "4": 0.7573702096055529,
+                "8": 0.8966162170534959,
+                "16": 0.9599011593753395,
+                "32": 0.9779807626897313
+              },
+              "outsideRange": false,
+              "reason": "NFE 16 is the smallest supported budget with pass estimate 0.9599 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 5,
+              "nfe": 16,
+              "scores": {
+                "4": 0.8050499225523006,
+                "8": 0.8868024434879765,
+                "16": 0.9607332307723047,
+                "32": 0.9739587230542656
+              },
+              "outsideRange": false,
+              "reason": "NFE 16 is the smallest supported budget with pass estimate 0.9607 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 6,
+              "nfe": 16,
+              "scores": {
+                "4": 0.871735028811324,
+                "8": 0.9368831047913263,
+                "16": 0.964596375188472,
+                "32": 0.978419213827746
+              },
+              "outsideRange": false,
+              "reason": "NFE 16 is the smallest supported budget with pass estimate 0.9646 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 7,
+              "nfe": 16,
+              "scores": {
+                "4": 0.8274615578211632,
+                "8": 0.917944378544855,
+                "16": 0.965392496399768,
+                "32": 0.9818627487080921
+              },
+              "outsideRange": false,
+              "reason": "NFE 16 is the smallest supported budget with pass estimate 0.9654 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 8,
+              "nfe": 16,
+              "scores": {
+                "4": 0.828663391145451,
+                "8": 0.9358843052474487,
+                "16": 0.9713118597325511,
+                "32": 0.9808557137061443
+              },
+              "outsideRange": false,
+              "reason": "NFE 16 is the smallest supported budget with pass estimate 0.9713 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 9,
+              "nfe": 16,
+              "scores": {
+                "4": 0.8771667169026444,
+                "8": 0.9437581021289306,
+                "16": 0.9707854603772709,
+                "32": 0.9790784677092331
+              },
+              "outsideRange": false,
+              "reason": "NFE 16 is the smallest supported budget with pass estimate 0.9708 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 10,
+              "nfe": 16,
+              "scores": {
+                "4": 0.829323831650986,
+                "8": 0.9355269975773783,
+                "16": 0.9722540534485953,
+                "32": 0.981104925219272
+              },
+              "outsideRange": false,
+              "reason": "NFE 16 is the smallest supported budget with pass estimate 0.9723 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 11,
+              "nfe": 16,
+              "scores": {
+                "4": 0.8812950395197131,
+                "8": 0.9387562560653704,
+                "16": 0.9684525490761476,
+                "32": 0.978965468980664
+              },
+              "outsideRange": false,
+              "reason": "NFE 16 is the smallest supported budget with pass estimate 0.9685 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 12,
+              "nfe": 8,
+              "scores": {
+                "4": 0.9255620898393437,
+                "8": 0.9536926459990491,
+                "16": 0.9663886278888253,
+                "32": 0.9838364755977026
+              },
+              "outsideRange": false,
+              "reason": "NFE 8 is the smallest supported budget with pass estimate 0.9537 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 13,
+              "nfe": 16,
+              "scores": {
+                "4": 0.8898898652570336,
+                "8": 0.9470565393385795,
+                "16": 0.9709602798045621,
+                "32": 0.9793977272855559
+              },
+              "outsideRange": false,
+              "reason": "NFE 16 is the smallest supported budget with pass estimate 0.9710 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 14,
+              "nfe": 8,
+              "scores": {
+                "4": 0.8915480764374225,
+                "8": 0.9500651726450761,
+                "16": 0.9731837357906068,
+                "32": 0.9808109487553596
+              },
+              "outsideRange": false,
+              "reason": "NFE 8 is the smallest supported budget with pass estimate 0.9501 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 15,
+              "nfe": 16,
+              "scores": {
+                "4": 0.9195613733986455,
+                "8": 0.9495076612656442,
+                "16": 0.9723988176391315,
+                "32": 0.9813174146579525
+              },
+              "outsideRange": false,
+              "reason": "NFE 16 is the smallest supported budget with pass estimate 0.9724 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 16,
+              "nfe": 16,
+              "scores": {
+                "4": 0.9026236942512501,
+                "8": 0.9497623582696414,
+                "16": 0.9770418057520894,
+                "32": 0.9824870579666177
+              },
+              "outsideRange": false,
+              "reason": "NFE 16 is the smallest supported budget with pass estimate 0.9770 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 17,
+              "nfe": 8,
+              "scores": {
+                "4": 0.9031679450504434,
+                "8": 0.9515562789659807,
+                "16": 0.9766616783087567,
+                "32": 0.9818818041441514
+              },
+              "outsideRange": false,
+              "reason": "NFE 8 is the smallest supported budget with pass estimate 0.9516 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 18,
+              "nfe": 8,
+              "scores": {
+                "4": 0.9096780298127826,
+                "8": 0.950612236424193,
+                "16": 0.9756794707215283,
+                "32": 0.9815899779523769
+              },
+              "outsideRange": false,
+              "reason": "NFE 8 is the smallest supported budget with pass estimate 0.9506 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 19,
+              "nfe": 8,
+              "scores": {
+                "4": 0.9442519584261483,
+                "8": 0.9642257082163049,
+                "16": 0.976435939953459,
+                "32": 0.9838922475508971
+              },
+              "outsideRange": false,
+              "reason": "NFE 8 is the smallest supported budget with pass estimate 0.9642 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 20,
+              "nfe": 8,
+              "scores": {
+                "4": 0.9378592174378785,
+                "8": 0.964019513580323,
+                "16": 0.9756616560797097,
+                "32": 0.983808707101816
+              },
+              "outsideRange": false,
+              "reason": "NFE 8 is the smallest supported budget with pass estimate 0.9640 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 21,
+              "nfe": 8,
+              "scores": {
+                "4": 0.9014406668117081,
+                "8": 0.9655764392233704,
+                "16": 0.9810928155782134,
+                "32": 0.9884930203864616
+              },
+              "outsideRange": false,
+              "reason": "NFE 8 is the smallest supported budget with pass estimate 0.9656 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 22,
+              "nfe": 4,
+              "scores": {
+                "4": 0.9808329726117656,
+                "8": 0.9834806953975147,
+                "16": 0.9856036129793561,
+                "32": 0.9945182604595697
+              },
+              "outsideRange": false,
+              "reason": "NFE 4 is the smallest supported budget with pass estimate 0.9808 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 23,
+              "nfe": 4,
+              "scores": {
+                "4": 0.9663910973036233,
+                "8": 0.9735946614608612,
+                "16": 0.9845955129920553,
+                "32": 0.989413104080802
+              },
+              "outsideRange": false,
+              "reason": "NFE 4 is the smallest supported budget with pass estimate 0.9664 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 24,
+              "nfe": 8,
+              "scores": {
+                "4": 0.9483028576707396,
+                "8": 0.9686370931082573,
+                "16": 0.9822882786630817,
+                "32": 0.9853180709526087
+              },
+              "outsideRange": false,
+              "reason": "NFE 8 is the smallest supported budget with pass estimate 0.9686 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 25,
+              "nfe": 8,
+              "scores": {
+                "4": 0.949254991675728,
+                "8": 0.9678800622137292,
+                "16": 0.9821121715211784,
+                "32": 0.9850943799784151
+              },
+              "outsideRange": false,
+              "reason": "NFE 8 is the smallest supported budget with pass estimate 0.9679 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 26,
+              "nfe": 4,
+              "scores": {
+                "4": 0.9577260728987573,
+                "8": 0.9755336492539614,
+                "16": 0.9850296322472039,
+                "32": 0.9877804646697999
+              },
+              "outsideRange": false,
+              "reason": "NFE 4 is the smallest supported budget with pass estimate 0.9577 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 27,
+              "nfe": 4,
+              "scores": {
+                "4": 0.9657712861598734,
+                "8": 0.977871585536097,
+                "16": 0.9843303920078025,
+                "32": 0.9884838260029158
+              },
+              "outsideRange": false,
+              "reason": "NFE 4 is the smallest supported budget with pass estimate 0.9658 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 28,
+              "nfe": 4,
+              "scores": {
+                "4": 0.9556418889084569,
+                "8": 0.9728701363871025,
+                "16": 0.9839413367253366,
+                "32": 0.9870473118382156
+              },
+              "outsideRange": false,
+              "reason": "NFE 4 is the smallest supported budget with pass estimate 0.9556 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 29,
+              "nfe": 4,
+              "scores": {
+                "4": 0.9589131565463865,
+                "8": 0.9734804249150422,
+                "16": 0.9846764915027881,
+                "32": 0.9876207140438016
+              },
+              "outsideRange": false,
+              "reason": "NFE 4 is the smallest supported budget with pass estimate 0.9589 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 30,
+              "nfe": 4,
+              "scores": {
+                "4": 0.9727271949602568,
+                "8": 0.9823003042084285,
+                "16": 0.9861988089863484,
+                "32": 0.9912238965577806
+              },
+              "outsideRange": false,
+              "reason": "NFE 4 is the smallest supported budget with pass estimate 0.9727 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 31,
+              "nfe": 4,
+              "scores": {
+                "4": 0.9643397278989424,
+                "8": 0.9805748019923956,
+                "16": 0.9870162546807965,
+                "32": 0.9905392621459378
+              },
+              "outsideRange": false,
+              "reason": "NFE 4 is the smallest supported budget with pass estimate 0.9643 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 32,
+              "nfe": 4,
+              "scores": {
+                "4": 0.9749972118742898,
+                "8": 0.98394142726564,
+                "16": 0.9877781289615529,
+                "32": 0.9923279267051454
+              },
+              "outsideRange": false,
+              "reason": "NFE 4 is the smallest supported budget with pass estimate 0.9750 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 33,
+              "nfe": 4,
+              "scores": {
+                "4": 0.9733125424047261,
+                "8": 0.9834782039223549,
+                "16": 0.9885485903808955,
+                "32": 0.9917782975678393
+              },
+              "outsideRange": false,
+              "reason": "NFE 4 is the smallest supported budget with pass estimate 0.9733 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 34,
+              "nfe": 4,
+              "scores": {
+                "4": 0.9740969003673733,
+                "8": 0.9833831096161104,
+                "16": 0.9896672390368678,
+                "32": 0.9917946428043595
+              },
+              "outsideRange": false,
+              "reason": "NFE 4 is the smallest supported budget with pass estimate 0.9741 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 35,
+              "nfe": 4,
+              "scores": {
+                "4": 0.9783419448268628,
+                "8": 0.9853692523104217,
+                "16": 0.9901896311009001,
+                "32": 0.992713826140969
+              },
+              "outsideRange": false,
+              "reason": "NFE 4 is the smallest supported budget with pass estimate 0.9783 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 36,
+              "nfe": 4,
+              "scores": {
+                "4": 0.9846367415590372,
+                "8": 0.9892342272660674,
+                "16": 0.9912676257630233,
+                "32": 0.9944779252269366
+              },
+              "outsideRange": false,
+              "reason": "NFE 4 is the smallest supported budget with pass estimate 0.9846 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 37,
+              "nfe": 4,
+              "scores": {
+                "4": 0.986322317515973,
+                "8": 0.9906542584379768,
+                "16": 0.9929679214697668,
+                "32": 0.9950227364701837
+              },
+              "outsideRange": false,
+              "reason": "NFE 4 is the smallest supported budget with pass estimate 0.9863 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 38,
+              "nfe": 4,
+              "scores": {
+                "4": 0.9854297503586821,
+                "8": 0.9914178398640848,
+                "16": 0.9947885443531485,
+                "32": 0.995619051504482
+              },
+              "outsideRange": false,
+              "reason": "NFE 4 is the smallest supported budget with pass estimate 0.9854 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 39,
+              "nfe": 4,
+              "scores": {
+                "4": 0.9909122005239284,
+                "8": 0.9952344050821851,
+                "16": 0.9970384068919174,
+                "32": 0.9975381593522217
+              },
+              "outsideRange": false,
+              "reason": "NFE 4 is the smallest supported budget with pass estimate 0.9909 >= preset 0.9500; this is uncalibrated research selection."
+            }
+          ]
+        },
+        {
+          "id": "native_default_10",
+          "label": "Native 10",
+          "audio": "assets/audio/eb93c840159cd873f77d361064ff254ba0d7bf84fd9c99b5f52d5bba3c9d61e0.wav",
+          "waveformSha256": "eb93c840159cd873f77d361064ff254ba0d7bf84fd9c99b5f52d5bba3c9d61e0",
+          "fileSha256": "a0ea408e18327e3e841e3ef63631394bfee4e9610c11b082a937bb6456fc41f2",
+          "patches": 39,
+          "duration": 6.24,
+          "evaluations": 390,
+          "schedule": [
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "switches": 0,
+          "wer": 0.0,
+          "naturalness": 3.6207635402679443,
+          "humanQuality": null,
+          "decisions": []
+        },
+        {
+          "id": "fixed_4",
+          "label": "Fixed 4",
+          "audio": "assets/audio/57b6d9cc3c6420e4a751ace5b056b2f765be421b8d33a2c128da94f745fc9540.wav",
+          "waveformSha256": "57b6d9cc3c6420e4a751ace5b056b2f765be421b8d33a2c128da94f745fc9540",
+          "fileSha256": "54d949502f7318d9a6e919447c2639449333647b5342fb9f7cc37df04c4f700c",
+          "patches": 38,
+          "duration": 6.08,
+          "evaluations": 152,
+          "schedule": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "switches": 0,
+          "wer": 0.0,
+          "naturalness": 3.271763801574707,
+          "humanQuality": null,
+          "decisions": []
+        }
+      ]
+    },
+    {
+      "id": "p001-42",
+      "promptId": "p001",
+      "seed": 42,
+      "text": "The kettle is already on the stove.",
+      "group": "Development prompt",
+      "policies": [
+        {
+          "id": "fixed_32",
+          "label": "Fixed 32",
+          "audio": "assets/audio/7d7e891412dba699a97cf1a0fb911c346d483679e51fc95607ad15216e0f25bd.wav",
+          "waveformSha256": "7d7e891412dba699a97cf1a0fb911c346d483679e51fc95607ad15216e0f25bd",
+          "fileSha256": "2b5e7347663b41cb4d9d3e6c20aa1d78b5508598d8536a848275d96cc7ab2430",
+          "patches": 16,
+          "duration": 2.56,
+          "evaluations": 512,
+          "schedule": [
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32
+          ],
+          "switches": 0,
+          "wer": 0.0,
+          "naturalness": 4.065600872039795,
+          "humanQuality": null,
+          "decisions": []
+        },
+        {
+          "id": "adaptive",
+          "label": "Adaptive",
+          "audio": "assets/audio/7d7e891412dba699a97cf1a0fb911c346d483679e51fc95607ad15216e0f25bd.wav",
+          "waveformSha256": "7d7e891412dba699a97cf1a0fb911c346d483679e51fc95607ad15216e0f25bd",
+          "fileSha256": "2b5e7347663b41cb4d9d3e6c20aa1d78b5508598d8536a848275d96cc7ab2430",
+          "patches": 16,
+          "duration": 2.56,
+          "evaluations": 512,
+          "schedule": [
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32
+          ],
+          "switches": 0,
+          "wer": 0.0,
+          "naturalness": 4.065600872039795,
+          "humanQuality": null,
+          "decisions": [
+            {
+              "patchIndex": 0,
+              "nfe": 32,
+              "scores": {
+                "4": 0.2039553735030669,
+                "8": 0.22764929207478798,
+                "16": 0.48385684558499203,
+                "32": 0.9293595514753341
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 1,
+              "nfe": 32,
+              "scores": {
+                "4": 0.3828771184270449,
+                "8": 0.29652900452811226,
+                "16": 0.521950983041,
+                "32": 0.9415105646720958
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 2,
+              "nfe": 32,
+              "scores": {
+                "4": 0.3297229039197261,
+                "8": 0.20242429170520893,
+                "16": 0.6171433141678522,
+                "32": 0.9470833639092966
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 3,
+              "nfe": 32,
+              "scores": {
+                "4": 0.3442251258419979,
+                "8": 0.24551248333821765,
+                "16": 0.6135220298299727,
+                "32": 0.9372301163009015
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 4,
+              "nfe": 32,
+              "scores": {
+                "4": 0.2934478632853988,
+                "8": 0.20292842875455205,
+                "16": 0.655770533214154,
+                "32": 0.9479945045800892
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 5,
+              "nfe": 32,
+              "scores": {
+                "4": 0.5132766481528989,
+                "8": 0.31618677566847797,
+                "16": 0.6590153071620061,
+                "32": 0.9299301052746882
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 6,
+              "nfe": 32,
+              "scores": {
+                "4": 0.4336659027097873,
+                "8": 0.3190324144239278,
+                "16": 0.5483760548279702,
+                "32": 0.9400174628838598
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 7,
+              "nfe": 32,
+              "scores": {
+                "4": 0.39171575222964344,
+                "8": 0.2803575983315918,
+                "16": 0.6247527247284571,
+                "32": 0.9306665592260986
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 8,
+              "nfe": 32,
+              "scores": {
+                "4": 0.294230625279924,
+                "8": 0.16018270796460046,
+                "16": 0.9165145130141417,
+                "32": 0.9907954368212871
+              },
+              "outsideRange": false,
+              "reason": "NFE 32 is the smallest supported budget with pass estimate 0.9908 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 9,
+              "nfe": 32,
+              "scores": {
+                "4": 0.5560256797266098,
+                "8": 0.33881181562473156,
+                "16": 0.7074974408978724,
+                "32": 0.9368411906228514
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 10,
+              "nfe": 32,
+              "scores": {
+                "4": 0.3762953086311816,
+                "8": 0.2844761734871725,
+                "16": 0.643967561014824,
+                "32": 0.9324737378251364
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 11,
+              "nfe": 32,
+              "scores": {
+                "4": 0.3774974781632294,
+                "8": 0.33228806516794623,
+                "16": 0.6539299314589094,
+                "32": 0.9319178158927498
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 12,
+              "nfe": 32,
+              "scores": {
+                "4": 0.7779382213348143,
+                "8": 0.526113857147335,
+                "16": 0.749475464940704,
+                "32": 0.9502837241672935
+              },
+              "outsideRange": false,
+              "reason": "NFE 32 is the smallest supported budget with pass estimate 0.9503 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 13,
+              "nfe": 32,
+              "scores": {
+                "4": 0.736936907677365,
+                "8": 0.5191128034631575,
+                "16": 0.8308307467589712,
+                "32": 0.9475754944695018
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 14,
+              "nfe": 32,
+              "scores": {
+                "4": 0.8822265501205289,
+                "8": 0.8149670298937511,
+                "16": 0.9285861758762118,
+                "32": 0.9584439121681355
+              },
+              "outsideRange": false,
+              "reason": "NFE 32 is the smallest supported budget with pass estimate 0.9584 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 15,
+              "nfe": 32,
+              "scores": {
+                "4": 0.8942403102785002,
+                "8": 0.8560359695143491,
+                "16": 0.9157367567426693,
+                "32": 0.9497910550578678
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            }
+          ]
+        },
+        {
+          "id": "native_default_10",
+          "label": "Native 10",
+          "audio": "assets/audio/69d92bc2e8ff38c924cd49c7bebac09d1c7b69bf091e46f4622fc1410e1f5b70.wav",
+          "waveformSha256": "69d92bc2e8ff38c924cd49c7bebac09d1c7b69bf091e46f4622fc1410e1f5b70",
+          "fileSha256": "8ceb341606b8ccd76236ed8ba4b951954d408495ccc143193f9c3aa032e88a65",
+          "patches": 16,
+          "duration": 2.56,
+          "evaluations": 160,
+          "schedule": [
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "switches": 0,
+          "wer": 0.0,
+          "naturalness": 3.8217523097991943,
+          "humanQuality": null,
+          "decisions": []
+        },
+        {
+          "id": "fixed_4",
+          "label": "Fixed 4",
+          "audio": "assets/audio/867d50bdc3c7ae0fcb21cb80b329edf3a990e955474ed700d4b56acac147b9ef.wav",
+          "waveformSha256": "867d50bdc3c7ae0fcb21cb80b329edf3a990e955474ed700d4b56acac147b9ef",
+          "fileSha256": "2b2a6b4ed233d4e1bd1a5c079333e8deab6deba612ba284d0e9e1608527d7b73",
+          "patches": 17,
+          "duration": 2.72,
+          "evaluations": 68,
+          "schedule": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "switches": 0,
+          "wer": 0.0,
+          "naturalness": 3.11742901802063,
+          "humanQuality": null,
+          "decisions": []
+        }
+      ]
+    },
+    {
+      "id": "p037-44",
+      "promptId": "p037",
+      "seed": 44,
+      "text": "Wait, you're leaving already?",
+      "group": "Development prompt",
+      "policies": [
+        {
+          "id": "fixed_32",
+          "label": "Fixed 32",
+          "audio": "assets/audio/eeb0a885a479399d6a27968727e501a89597c76a22eef97131b2e477c35c155f.wav",
+          "waveformSha256": "eeb0a885a479399d6a27968727e501a89597c76a22eef97131b2e477c35c155f",
+          "fileSha256": "21f5657d1a8547ce5c36df50e8f12432640527223377ffda16f46b9dab89d741",
+          "patches": 9,
+          "duration": 1.44,
+          "evaluations": 288,
+          "schedule": [
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32
+          ],
+          "switches": 0,
+          "wer": 0.0,
+          "naturalness": 4.100034713745117,
+          "humanQuality": null,
+          "decisions": []
+        },
+        {
+          "id": "adaptive",
+          "label": "Adaptive",
+          "audio": "assets/audio/eeb0a885a479399d6a27968727e501a89597c76a22eef97131b2e477c35c155f.wav",
+          "waveformSha256": "eeb0a885a479399d6a27968727e501a89597c76a22eef97131b2e477c35c155f",
+          "fileSha256": "21f5657d1a8547ce5c36df50e8f12432640527223377ffda16f46b9dab89d741",
+          "patches": 9,
+          "duration": 1.44,
+          "evaluations": 288,
+          "schedule": [
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32
+          ],
+          "switches": 0,
+          "wer": 0.0,
+          "naturalness": 4.100034713745117,
+          "humanQuality": null,
+          "decisions": [
+            {
+              "patchIndex": 0,
+              "nfe": 32,
+              "scores": {
+                "4": 0.061141919939536514,
+                "8": 0.5973852229015783,
+                "16": 0.8200331082958243,
+                "32": 0.988521871147069
+              },
+              "outsideRange": false,
+              "reason": "NFE 32 is the smallest supported budget with pass estimate 0.9885 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 1,
+              "nfe": 32,
+              "scores": {
+                "4": 0.07922085860786134,
+                "8": 0.4456563052295,
+                "16": 0.8162026189073367,
+                "32": 0.9840972831574684
+              },
+              "outsideRange": false,
+              "reason": "NFE 32 is the smallest supported budget with pass estimate 0.9841 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 2,
+              "nfe": 32,
+              "scores": {
+                "4": 0.0678040992876435,
+                "8": 0.4494729639029507,
+                "16": 0.8223181020331481,
+                "32": 0.985435670698458
+              },
+              "outsideRange": false,
+              "reason": "NFE 32 is the smallest supported budget with pass estimate 0.9854 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 3,
+              "nfe": 32,
+              "scores": {
+                "4": 0.07942793583354692,
+                "8": 0.41000310996570805,
+                "16": 0.8290402404707473,
+                "32": 0.9842819906058873
+              },
+              "outsideRange": false,
+              "reason": "NFE 32 is the smallest supported budget with pass estimate 0.9843 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 4,
+              "nfe": 32,
+              "scores": {
+                "4": 0.06175023023210043,
+                "8": 0.14168733323302848,
+                "16": 0.8893550601289656,
+                "32": 0.9931590659356769
+              },
+              "outsideRange": false,
+              "reason": "NFE 32 is the smallest supported budget with pass estimate 0.9932 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 5,
+              "nfe": 32,
+              "scores": {
+                "4": 0.10135737755477975,
+                "8": 0.3855779885410204,
+                "16": 0.8168662180512826,
+                "32": 0.9822938257465945
+              },
+              "outsideRange": false,
+              "reason": "NFE 32 is the smallest supported budget with pass estimate 0.9823 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 6,
+              "nfe": 32,
+              "scores": {
+                "4": 0.11306309004662556,
+                "8": 0.44219113700370904,
+                "16": 0.8307347332110963,
+                "32": 0.9813236397671877
+              },
+              "outsideRange": false,
+              "reason": "NFE 32 is the smallest supported budget with pass estimate 0.9813 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 7,
+              "nfe": 32,
+              "scores": {
+                "4": 0.1332346182600895,
+                "8": 0.5386050365526088,
+                "16": 0.8705918011967931,
+                "32": 0.980057775117508
+              },
+              "outsideRange": false,
+              "reason": "NFE 32 is the smallest supported budget with pass estimate 0.9801 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 8,
+              "nfe": 32,
+              "scores": {
+                "4": 0.23131934830057022,
+                "8": 0.6790951794233133,
+                "16": 0.8619552294176542,
+                "32": 0.9750666794065088
+              },
+              "outsideRange": false,
+              "reason": "NFE 32 is the smallest supported budget with pass estimate 0.9751 >= preset 0.9500; this is uncalibrated research selection."
+            }
+          ]
+        },
+        {
+          "id": "native_default_10",
+          "label": "Native 10",
+          "audio": "assets/audio/822b99c54d58c5202c5b9317bbcba0dbb05f65e9c49f66f729197c03d78f2565.wav",
+          "waveformSha256": "822b99c54d58c5202c5b9317bbcba0dbb05f65e9c49f66f729197c03d78f2565",
+          "fileSha256": "8d508d7b5dde7515d25d0d55c2bdd6e5cb84f960ad32ea458e8c870dbff9267e",
+          "patches": 10,
+          "duration": 1.6,
+          "evaluations": 100,
+          "schedule": [
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "switches": 0,
+          "wer": 0.0,
+          "naturalness": 3.9580986499786377,
+          "humanQuality": null,
+          "decisions": []
+        },
+        {
+          "id": "fixed_4",
+          "label": "Fixed 4",
+          "audio": "assets/audio/0b9f50bf49a1c3c8367b2e35b645daec6479f56d8cd67bf4b0198b63bc76cdaf.wav",
+          "waveformSha256": "0b9f50bf49a1c3c8367b2e35b645daec6479f56d8cd67bf4b0198b63bc76cdaf",
+          "fileSha256": "aafcfbd7da08b51f2e3fcf2b4e4ea67320fa10bca82c28edcab21b1ce9814181",
+          "patches": 12,
+          "duration": 1.92,
+          "evaluations": 48,
+          "schedule": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "switches": 0,
+          "wer": 0.0,
+          "naturalness": 3.8324756622314453,
+          "humanQuality": null,
+          "decisions": []
+        }
+      ]
+    },
+    {
+      "id": "state-holdout-001-101",
+      "promptId": "state-holdout-001",
+      "seed": 101,
+      "text": "I said Tuesday, not Thursday.",
+      "group": "Frozen unseen prompt",
+      "policies": [
+        {
+          "id": "fixed_32",
+          "label": "Fixed 32",
+          "audio": "assets/audio/14155a2468e7793eaaacc952d94cd01aa776c7c37f7728198cbbada7cb0d22a2.wav",
+          "waveformSha256": "14155a2468e7793eaaacc952d94cd01aa776c7c37f7728198cbbada7cb0d22a2",
+          "fileSha256": "b53459321a9a6c4916fc8b0339cdb2bef453e6d4a74b97a3ec831eb10e656a20",
+          "patches": 21,
+          "duration": 3.36,
+          "evaluations": 672,
+          "schedule": [
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32
+          ],
+          "switches": 0,
+          "wer": 0.0,
+          "naturalness": 4.308928966522217,
+          "humanQuality": null,
+          "decisions": []
+        },
+        {
+          "id": "adaptive",
+          "label": "Adaptive",
+          "audio": "assets/audio/14155a2468e7793eaaacc952d94cd01aa776c7c37f7728198cbbada7cb0d22a2.wav",
+          "waveformSha256": "14155a2468e7793eaaacc952d94cd01aa776c7c37f7728198cbbada7cb0d22a2",
+          "fileSha256": "b53459321a9a6c4916fc8b0339cdb2bef453e6d4a74b97a3ec831eb10e656a20",
+          "patches": 21,
+          "duration": 3.36,
+          "evaluations": 672,
+          "schedule": [
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32
+          ],
+          "switches": 0,
+          "wer": 0.0,
+          "naturalness": 4.308928966522217,
+          "humanQuality": null,
+          "decisions": [
+            {
+              "patchIndex": 0,
+              "nfe": 32,
+              "scores": {
+                "4": 0.12638258518876744,
+                "8": 0.35235184513871526,
+                "16": 0.599688946342146,
+                "32": 0.9454379331716841
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 1,
+              "nfe": 32,
+              "scores": {
+                "4": 0.1758702283304611,
+                "8": 0.34241191777030994,
+                "16": 0.575975350718374,
+                "32": 0.9326462015128604
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 2,
+              "nfe": 32,
+              "scores": {
+                "4": 0.19091277003795662,
+                "8": 0.3441585258231373,
+                "16": 0.5851020388331853,
+                "32": 0.9342662930804444
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 3,
+              "nfe": 32,
+              "scores": {
+                "4": 0.17740579338124782,
+                "8": 0.347864082742827,
+                "16": 0.6235370622607507,
+                "32": 0.9433730261549025
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 4,
+              "nfe": 32,
+              "scores": {
+                "4": 0.21987621113715694,
+                "8": 0.3809726595532592,
+                "16": 0.5949253230044772,
+                "32": 0.9183927675501705
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 5,
+              "nfe": 32,
+              "scores": {
+                "4": 0.20255516129804949,
+                "8": 0.3865578147462685,
+                "16": 0.5955771927045289,
+                "32": 0.9277980503431378
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 6,
+              "nfe": 32,
+              "scores": {
+                "4": 0.2337821780396364,
+                "8": 0.3534871255584664,
+                "16": 0.5971985703050119,
+                "32": 0.9280989450858058
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 7,
+              "nfe": 32,
+              "scores": {
+                "4": 0.2889675607779744,
+                "8": 0.341698257264151,
+                "16": 0.6672093674154179,
+                "32": 0.9434903447308249
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 8,
+              "nfe": 32,
+              "scores": {
+                "4": 0.2712323352885638,
+                "8": 0.4032815734200251,
+                "16": 0.6105609972836624,
+                "32": 0.9060068558927113
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 9,
+              "nfe": 32,
+              "scores": {
+                "4": 0.3117000638264502,
+                "8": 0.3834639235517115,
+                "16": 0.6602122733430218,
+                "32": 0.9097250739856041
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 10,
+              "nfe": 32,
+              "scores": {
+                "4": 0.2779233524880929,
+                "8": 0.41564120763037904,
+                "16": 0.6233451512280511,
+                "32": 0.8996644634454363
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 11,
+              "nfe": 32,
+              "scores": {
+                "4": 0.36357185940555414,
+                "8": 0.40592015459189607,
+                "16": 0.6244579584942942,
+                "32": 0.9009985325878929
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 12,
+              "nfe": 32,
+              "scores": {
+                "4": 0.3879277143885386,
+                "8": 0.4148482069926955,
+                "16": 0.6161416886833729,
+                "32": 0.907487086796531
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 13,
+              "nfe": 32,
+              "scores": {
+                "4": 0.42109024467081974,
+                "8": 0.4329409836486668,
+                "16": 0.629382611697325,
+                "32": 0.9110132314261336
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 14,
+              "nfe": 32,
+              "scores": {
+                "4": 0.36909963306901156,
+                "8": 0.4886753977790554,
+                "16": 0.6350303826620912,
+                "32": 0.8964585947991139
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 15,
+              "nfe": 32,
+              "scores": {
+                "4": 0.43355756179853594,
+                "8": 0.5240585009334311,
+                "16": 0.6311071818009998,
+                "32": 0.8981401653085407
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 16,
+              "nfe": 32,
+              "scores": {
+                "4": 0.4656109567730821,
+                "8": 0.5338490144553224,
+                "16": 0.6285136958856912,
+                "32": 0.8955378802308777
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 17,
+              "nfe": 32,
+              "scores": {
+                "4": 0.4863850384733026,
+                "8": 0.5251872994064447,
+                "16": 0.6393941052588817,
+                "32": 0.8988865003099349
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 18,
+              "nfe": 32,
+              "scores": {
+                "4": 0.5963164412540554,
+                "8": 0.5212736448647429,
+                "16": 0.7263005031565811,
+                "32": 0.921535332951568
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 19,
+              "nfe": 32,
+              "scores": {
+                "4": 0.7162676162762575,
+                "8": 0.6895339695328047,
+                "16": 0.8366546802490923,
+                "32": 0.9212132049051199
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 20,
+              "nfe": 32,
+              "scores": {
+                "4": 0.8588077625422071,
+                "8": 0.8728768786378135,
+                "16": 0.9142271645501596,
+                "32": 0.9449303141972365
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            }
+          ]
+        },
+        {
+          "id": "native_default_10",
+          "label": "Native 10",
+          "audio": "assets/audio/fc1933a01c3ed9c7341e9e689c0059ee3bb47fe71a7595f9fc01b309af17528d.wav",
+          "waveformSha256": "fc1933a01c3ed9c7341e9e689c0059ee3bb47fe71a7595f9fc01b309af17528d",
+          "fileSha256": "c48cb2404f4fb62b98a1b9485ab98d7ad9835377ae9b157910241c8902ce5779",
+          "patches": 20,
+          "duration": 3.2,
+          "evaluations": 200,
+          "schedule": [
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "switches": 0,
+          "wer": 0.0,
+          "naturalness": 4.374362945556641,
+          "humanQuality": null,
+          "decisions": []
+        },
+        {
+          "id": "fixed_4",
+          "label": "Fixed 4",
+          "audio": "assets/audio/037a941b317a718dbdf28d19ff2a6809adb95d494f019d32445fd9bf78af7324.wav",
+          "waveformSha256": "037a941b317a718dbdf28d19ff2a6809adb95d494f019d32445fd9bf78af7324",
+          "fileSha256": "c110db942f3a568223d1be91bafe7c73fceea8dbd1258186e433ac83aea7e61d",
+          "patches": 20,
+          "duration": 3.2,
+          "evaluations": 80,
+          "schedule": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "switches": 0,
+          "wer": 0.0,
+          "naturalness": 1.9467726945877075,
+          "humanQuality": null,
+          "decisions": []
+        }
+      ]
+    },
+    {
+      "id": "state-holdout-002-102",
+      "promptId": "state-holdout-002",
+      "seed": 102,
+      "text": "Please read invoice B-207 for $63.40.",
+      "group": "Frozen unseen prompt",
+      "policies": [
+        {
+          "id": "fixed_32",
+          "label": "Fixed 32",
+          "audio": "assets/audio/083ebc93ed4551a378801a6a7679cb5d8d2e8a7a8402cc6346d501ee70f07f60.wav",
+          "waveformSha256": "083ebc93ed4551a378801a6a7679cb5d8d2e8a7a8402cc6346d501ee70f07f60",
+          "fileSha256": "c8b38bf4274a2e515d79783d5f7f083a8f6726403cc17c2e0f8e0ce4aa8dc518",
+          "patches": 33,
+          "duration": 5.28,
+          "evaluations": 1056,
+          "schedule": [
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32
+          ],
+          "switches": 0,
+          "wer": 0.2857,
+          "naturalness": 4.272768497467041,
+          "humanQuality": null,
+          "decisions": []
+        },
+        {
+          "id": "adaptive",
+          "label": "Adaptive",
+          "audio": "assets/audio/dafc8e5a560e5ce515b755540b767d1d735f7afa6723d8977ed6528368fe86b6.wav",
+          "waveformSha256": "dafc8e5a560e5ce515b755540b767d1d735f7afa6723d8977ed6528368fe86b6",
+          "fileSha256": "119de1724a760f7c8cb05fb3ae3bdf9feb7070f81951a2101934d25062c02941",
+          "patches": 30,
+          "duration": 4.8,
+          "evaluations": 240,
+          "schedule": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "switches": 0,
+          "wer": 0.1429,
+          "naturalness": 3.9712305068969727,
+          "humanQuality": null,
+          "decisions": [
+            {
+              "patchIndex": 0,
+              "nfe": 8,
+              "scores": {
+                "4": 0.10688592952678101,
+                "8": 0.9683255344967523,
+                "16": 0.9928361759718524,
+                "32": 0.9986705177585687
+              },
+              "outsideRange": true,
+              "reason": "NFE 8 is the smallest supported budget with pass estimate 0.9683 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 1,
+              "nfe": 8,
+              "scores": {
+                "4": 0.12450659439489842,
+                "8": 0.9668998558310508,
+                "16": 0.9928905555494459,
+                "32": 0.9985400680130007
+              },
+              "outsideRange": true,
+              "reason": "NFE 8 is the smallest supported budget with pass estimate 0.9669 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 2,
+              "nfe": 8,
+              "scores": {
+                "4": 0.14273266954338615,
+                "8": 0.9677975028775476,
+                "16": 0.9934930785853316,
+                "32": 0.9984501576140898
+              },
+              "outsideRange": true,
+              "reason": "NFE 8 is the smallest supported budget with pass estimate 0.9678 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 3,
+              "nfe": 8,
+              "scores": {
+                "4": 0.12058900479474853,
+                "8": 0.9650297107629697,
+                "16": 0.9937080010789772,
+                "32": 0.9985868165514257
+              },
+              "outsideRange": true,
+              "reason": "NFE 8 is the smallest supported budget with pass estimate 0.9650 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 4,
+              "nfe": 8,
+              "scores": {
+                "4": 0.19573346888429477,
+                "8": 0.9711840362421352,
+                "16": 0.9939070986641806,
+                "32": 0.9983733406336425
+              },
+              "outsideRange": true,
+              "reason": "NFE 8 is the smallest supported budget with pass estimate 0.9712 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 5,
+              "nfe": 8,
+              "scores": {
+                "4": 0.13742480443938562,
+                "8": 0.9656365234567937,
+                "16": 0.9934196582875318,
+                "32": 0.998481975145952
+              },
+              "outsideRange": true,
+              "reason": "NFE 8 is the smallest supported budget with pass estimate 0.9656 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 6,
+              "nfe": 8,
+              "scores": {
+                "4": 0.2210647685335817,
+                "8": 0.9732589562319962,
+                "16": 0.9943967437242774,
+                "32": 0.9983687115834861
+              },
+              "outsideRange": true,
+              "reason": "NFE 8 is the smallest supported budget with pass estimate 0.9733 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 7,
+              "nfe": 8,
+              "scores": {
+                "4": 0.22750962915003825,
+                "8": 0.974025149985458,
+                "16": 0.9942228580854383,
+                "32": 0.9984094893404633
+              },
+              "outsideRange": true,
+              "reason": "NFE 8 is the smallest supported budget with pass estimate 0.9740 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 8,
+              "nfe": 8,
+              "scores": {
+                "4": 0.2822715789618489,
+                "8": 0.9724583289750761,
+                "16": 0.9943729392340727,
+                "32": 0.99811855144534
+              },
+              "outsideRange": true,
+              "reason": "NFE 8 is the smallest supported budget with pass estimate 0.9725 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 9,
+              "nfe": 8,
+              "scores": {
+                "4": 0.25358596394780863,
+                "8": 0.9757709357104517,
+                "16": 0.9942398251031529,
+                "32": 0.9984118641141335
+              },
+              "outsideRange": true,
+              "reason": "NFE 8 is the smallest supported budget with pass estimate 0.9758 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 10,
+              "nfe": 8,
+              "scores": {
+                "4": 0.2066303376356903,
+                "8": 0.9730626008938156,
+                "16": 0.9942917747349993,
+                "32": 0.9985090758692001
+              },
+              "outsideRange": true,
+              "reason": "NFE 8 is the smallest supported budget with pass estimate 0.9731 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 11,
+              "nfe": 8,
+              "scores": {
+                "4": 0.2773536396447453,
+                "8": 0.9779359092178259,
+                "16": 0.9947492614316032,
+                "32": 0.9984822355210405
+              },
+              "outsideRange": true,
+              "reason": "NFE 8 is the smallest supported budget with pass estimate 0.9779 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 12,
+              "nfe": 8,
+              "scores": {
+                "4": 0.2948166962782829,
+                "8": 0.9768852764289231,
+                "16": 0.9942756745646975,
+                "32": 0.9983731646988341
+              },
+              "outsideRange": true,
+              "reason": "NFE 8 is the smallest supported budget with pass estimate 0.9769 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 13,
+              "nfe": 8,
+              "scores": {
+                "4": 0.2924561757274877,
+                "8": 0.9764033408985494,
+                "16": 0.9947556371028409,
+                "32": 0.9984533151092779
+              },
+              "outsideRange": true,
+              "reason": "NFE 8 is the smallest supported budget with pass estimate 0.9764 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 14,
+              "nfe": 8,
+              "scores": {
+                "4": 0.3465799314777179,
+                "8": 0.9793811288973534,
+                "16": 0.9946105290317105,
+                "32": 0.998391292706487
+              },
+              "outsideRange": true,
+              "reason": "NFE 8 is the smallest supported budget with pass estimate 0.9794 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 15,
+              "nfe": 8,
+              "scores": {
+                "4": 0.3000930377730118,
+                "8": 0.9748791148263752,
+                "16": 0.9954451215368781,
+                "32": 0.9983924660324784
+              },
+              "outsideRange": true,
+              "reason": "NFE 8 is the smallest supported budget with pass estimate 0.9749 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 16,
+              "nfe": 8,
+              "scores": {
+                "4": 0.2753202328327304,
+                "8": 0.9771482521824965,
+                "16": 0.9946339783304078,
+                "32": 0.9985878566879017
+              },
+              "outsideRange": true,
+              "reason": "NFE 8 is the smallest supported budget with pass estimate 0.9771 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 17,
+              "nfe": 8,
+              "scores": {
+                "4": 0.28542722923239766,
+                "8": 0.9781861511981953,
+                "16": 0.994302059736166,
+                "32": 0.9986460747186313
+              },
+              "outsideRange": true,
+              "reason": "NFE 8 is the smallest supported budget with pass estimate 0.9782 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 18,
+              "nfe": 8,
+              "scores": {
+                "4": 0.2984032425837854,
+                "8": 0.9772246043442386,
+                "16": 0.9954125039406673,
+                "32": 0.9985811434427964
+              },
+              "outsideRange": true,
+              "reason": "NFE 8 is the smallest supported budget with pass estimate 0.9772 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 19,
+              "nfe": 8,
+              "scores": {
+                "4": 0.36316145771841085,
+                "8": 0.9806575293018773,
+                "16": 0.9954796649906946,
+                "32": 0.9985567182576207
+              },
+              "outsideRange": true,
+              "reason": "NFE 8 is the smallest supported budget with pass estimate 0.9807 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 20,
+              "nfe": 8,
+              "scores": {
+                "4": 0.4336595017494124,
+                "8": 0.979251482110322,
+                "16": 0.9957287585386586,
+                "32": 0.9982612315033929
+              },
+              "outsideRange": true,
+              "reason": "NFE 8 is the smallest supported budget with pass estimate 0.9793 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 21,
+              "nfe": 8,
+              "scores": {
+                "4": 0.5451483160412723,
+                "8": 0.9813107746005444,
+                "16": 0.9952946566394031,
+                "32": 0.9980258667961127
+              },
+              "outsideRange": true,
+              "reason": "NFE 8 is the smallest supported budget with pass estimate 0.9813 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 22,
+              "nfe": 8,
+              "scores": {
+                "4": 0.3808233818832225,
+                "8": 0.9793445421521981,
+                "16": 0.995334085621764,
+                "32": 0.9984617249660571
+              },
+              "outsideRange": true,
+              "reason": "NFE 8 is the smallest supported budget with pass estimate 0.9793 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 23,
+              "nfe": 8,
+              "scores": {
+                "4": 0.433568274277999,
+                "8": 0.9825807455650105,
+                "16": 0.9962640512622212,
+                "32": 0.9985843709558612
+              },
+              "outsideRange": true,
+              "reason": "NFE 8 is the smallest supported budget with pass estimate 0.9826 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 24,
+              "nfe": 8,
+              "scores": {
+                "4": 0.5162234336702441,
+                "8": 0.9840230022974308,
+                "16": 0.9958664770197941,
+                "32": 0.9985050854730626
+              },
+              "outsideRange": true,
+              "reason": "NFE 8 is the smallest supported budget with pass estimate 0.9840 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 25,
+              "nfe": 8,
+              "scores": {
+                "4": 0.5144565814977256,
+                "8": 0.9847593023562352,
+                "16": 0.9954873874235798,
+                "32": 0.9985445122257918
+              },
+              "outsideRange": true,
+              "reason": "NFE 8 is the smallest supported budget with pass estimate 0.9848 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 26,
+              "nfe": 8,
+              "scores": {
+                "4": 0.44994896911118704,
+                "8": 0.9818422427095844,
+                "16": 0.9964224580635714,
+                "32": 0.9985810618687286
+              },
+              "outsideRange": true,
+              "reason": "NFE 8 is the smallest supported budget with pass estimate 0.9818 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 27,
+              "nfe": 8,
+              "scores": {
+                "4": 0.605422205783225,
+                "8": 0.9869001768122255,
+                "16": 0.996073848017894,
+                "32": 0.9984846540143953
+              },
+              "outsideRange": true,
+              "reason": "NFE 8 is the smallest supported budget with pass estimate 0.9869 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 28,
+              "nfe": 8,
+              "scores": {
+                "4": 0.7494905111614208,
+                "8": 0.9914498979604182,
+                "16": 0.9971603665450722,
+                "32": 0.9986257958828367
+              },
+              "outsideRange": true,
+              "reason": "NFE 8 is the smallest supported budget with pass estimate 0.9914 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 29,
+              "nfe": 8,
+              "scores": {
+                "4": 0.8606094373150551,
+                "8": 0.9948859144483824,
+                "16": 0.9980946011970838,
+                "32": 0.9990142672327512
+              },
+              "outsideRange": true,
+              "reason": "NFE 8 is the smallest supported budget with pass estimate 0.9949 >= preset 0.9500; this is uncalibrated research selection."
+            }
+          ]
+        },
+        {
+          "id": "native_default_10",
+          "label": "Native 10",
+          "audio": "assets/audio/fa408603fd771f51c40768928a74922cbee4799e0421e346b1dc163c09919a20.wav",
+          "waveformSha256": "fa408603fd771f51c40768928a74922cbee4799e0421e346b1dc163c09919a20",
+          "fileSha256": "3abc235b5e48eee61cb3f1b1808deee15822bf86de71430f1a88a736b31b5b49",
+          "patches": 29,
+          "duration": 4.64,
+          "evaluations": 290,
+          "schedule": [
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "switches": 0,
+          "wer": 0.1429,
+          "naturalness": 4.412998199462891,
+          "humanQuality": null,
+          "decisions": []
+        },
+        {
+          "id": "fixed_4",
+          "label": "Fixed 4",
+          "audio": "assets/audio/ff82cf060c7988d96285e8e2ff78e0190b9f0dd11f8cce6504ac7265624ed05b.wav",
+          "waveformSha256": "ff82cf060c7988d96285e8e2ff78e0190b9f0dd11f8cce6504ac7265624ed05b",
+          "fileSha256": "fa345c6ca3e79a4165f9660a55b8e5ebf86bad3d98d5826c146afdeac7b05be8",
+          "patches": 32,
+          "duration": 5.12,
+          "evaluations": 128,
+          "schedule": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "switches": 0,
+          "wer": 0.0,
+          "naturalness": 3.9930217266082764,
+          "humanQuality": null,
+          "decisions": []
+        }
+      ]
+    },
+    {
+      "id": "state-holdout-003-103",
+      "promptId": "state-holdout-003",
+      "seed": 103,
+      "text": "Wait... did you mean now?",
+      "group": "Frozen unseen prompt",
+      "policies": [
+        {
+          "id": "fixed_32",
+          "label": "Fixed 32",
+          "audio": "assets/audio/62ae8902af8d2c3649c1506fb7820a1a2f7dd2422ee1b0bb18e2c8a6bf862a09.wav",
+          "waveformSha256": "62ae8902af8d2c3649c1506fb7820a1a2f7dd2422ee1b0bb18e2c8a6bf862a09",
+          "fileSha256": "1b1d9c3153be630f19f0d5096c883de8aa88564230de3e88642985f4cb4bfe8a",
+          "patches": 16,
+          "duration": 2.56,
+          "evaluations": 512,
+          "schedule": [
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32
+          ],
+          "switches": 0,
+          "wer": 0.0,
+          "naturalness": 4.321609973907471,
+          "humanQuality": null,
+          "decisions": []
+        },
+        {
+          "id": "adaptive",
+          "label": "Adaptive",
+          "audio": "assets/audio/4d175d016be6878a62effec8dced2c6172118a737e76baf1e0d8d2af9e01ad66.wav",
+          "waveformSha256": "4d175d016be6878a62effec8dced2c6172118a737e76baf1e0d8d2af9e01ad66",
+          "fileSha256": "6654a492cfab2d0e89a0b7059ce024ef213a68cbcb80f7e58c83901274eecb17",
+          "patches": 16,
+          "duration": 2.56,
+          "evaluations": 288,
+          "schedule": [
+            32,
+            16,
+            16,
+            16,
+            16,
+            16,
+            32,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16
+          ],
+          "switches": 3,
+          "wer": 0.0,
+          "naturalness": 4.192907333374023,
+          "humanQuality": null,
+          "decisions": [
+            {
+              "patchIndex": 0,
+              "nfe": 32,
+              "scores": {
+                "4": 0.2007296535568016,
+                "8": 0.7696603106452157,
+                "16": 0.9391228331702406,
+                "32": 0.9865263834502933
+              },
+              "outsideRange": true,
+              "reason": "NFE 32 is the smallest supported budget with pass estimate 0.9865 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 1,
+              "nfe": 16,
+              "scores": {
+                "4": 0.34180160584335767,
+                "8": 0.783101387869579,
+                "16": 0.9515757521429674,
+                "32": 0.9863095504505704
+              },
+              "outsideRange": true,
+              "reason": "NFE 16 is the smallest supported budget with pass estimate 0.9516 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 2,
+              "nfe": 16,
+              "scores": {
+                "4": 0.30111520629528926,
+                "8": 0.7858778572910813,
+                "16": 0.9504395658067747,
+                "32": 0.984853543860963
+              },
+              "outsideRange": true,
+              "reason": "NFE 16 is the smallest supported budget with pass estimate 0.9504 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 3,
+              "nfe": 16,
+              "scores": {
+                "4": 0.3155429892870398,
+                "8": 0.8035611037507252,
+                "16": 0.9514699223430418,
+                "32": 0.9833832076296253
+              },
+              "outsideRange": true,
+              "reason": "NFE 16 is the smallest supported budget with pass estimate 0.9515 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 4,
+              "nfe": 16,
+              "scores": {
+                "4": 0.2994007056854023,
+                "8": 0.7782188216997575,
+                "16": 0.9512139759830172,
+                "32": 0.9829587571291012
+              },
+              "outsideRange": true,
+              "reason": "NFE 16 is the smallest supported budget with pass estimate 0.9512 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 5,
+              "nfe": 16,
+              "scores": {
+                "4": 0.31469995026118475,
+                "8": 0.7961383542971273,
+                "16": 0.9505088237874704,
+                "32": 0.9826486751820128
+              },
+              "outsideRange": true,
+              "reason": "NFE 16 is the smallest supported budget with pass estimate 0.9505 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 6,
+              "nfe": 32,
+              "scores": {
+                "4": 0.3507392716638062,
+                "8": 0.7948079494967315,
+                "16": 0.9478655619119132,
+                "32": 0.980592128047133
+              },
+              "outsideRange": true,
+              "reason": "NFE 32 is the smallest supported budget with pass estimate 0.9806 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 7,
+              "nfe": 16,
+              "scores": {
+                "4": 0.3112181599266923,
+                "8": 0.791851285349998,
+                "16": 0.9509595905822322,
+                "32": 0.9825946853430395
+              },
+              "outsideRange": true,
+              "reason": "NFE 16 is the smallest supported budget with pass estimate 0.9510 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 8,
+              "nfe": 16,
+              "scores": {
+                "4": 0.29601059337810093,
+                "8": 0.7886880125082337,
+                "16": 0.9509727561735334,
+                "32": 0.9826390275573641
+              },
+              "outsideRange": true,
+              "reason": "NFE 16 is the smallest supported budget with pass estimate 0.9510 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 9,
+              "nfe": 16,
+              "scores": {
+                "4": 0.3508133453494457,
+                "8": 0.7837397230522338,
+                "16": 0.9535707098409768,
+                "32": 0.981545903162344
+              },
+              "outsideRange": true,
+              "reason": "NFE 16 is the smallest supported budget with pass estimate 0.9536 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 10,
+              "nfe": 16,
+              "scores": {
+                "4": 0.4484525727956332,
+                "8": 0.8165006052333302,
+                "16": 0.9546781212819733,
+                "32": 0.9782564539533469
+              },
+              "outsideRange": true,
+              "reason": "NFE 16 is the smallest supported budget with pass estimate 0.9547 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 11,
+              "nfe": 16,
+              "scores": {
+                "4": 0.6110120079941272,
+                "8": 0.8569566836917447,
+                "16": 0.9589353911846562,
+                "32": 0.9819226678079885
+              },
+              "outsideRange": true,
+              "reason": "NFE 16 is the smallest supported budget with pass estimate 0.9589 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 12,
+              "nfe": 16,
+              "scores": {
+                "4": 0.601080870370685,
+                "8": 0.8539037373904538,
+                "16": 0.9578428397487292,
+                "32": 0.9798617791303158
+              },
+              "outsideRange": true,
+              "reason": "NFE 16 is the smallest supported budget with pass estimate 0.9578 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 13,
+              "nfe": 16,
+              "scores": {
+                "4": 0.5726630822795312,
+                "8": 0.8570221805084405,
+                "16": 0.9570885032413612,
+                "32": 0.9759566604429831
+              },
+              "outsideRange": true,
+              "reason": "NFE 16 is the smallest supported budget with pass estimate 0.9571 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 14,
+              "nfe": 16,
+              "scores": {
+                "4": 0.6411690256158598,
+                "8": 0.9014688756529776,
+                "16": 0.9676098818762701,
+                "32": 0.9774726848717213
+              },
+              "outsideRange": true,
+              "reason": "NFE 16 is the smallest supported budget with pass estimate 0.9676 >= preset 0.9500; this is uncalibrated research selection."
+            },
+            {
+              "patchIndex": 15,
+              "nfe": 16,
+              "scores": {
+                "4": 0.6647629282743758,
+                "8": 0.9115387214181742,
+                "16": 0.9670928125557144,
+                "32": 0.9774138111202219
+              },
+              "outsideRange": true,
+              "reason": "NFE 16 is the smallest supported budget with pass estimate 0.9671 >= preset 0.9500; this is uncalibrated research selection."
+            }
+          ]
+        },
+        {
+          "id": "native_default_10",
+          "label": "Native 10",
+          "audio": "assets/audio/fa7dbd60d3b819d2494542d59cc93799377e721d2090b8a6fc96e5579d472309.wav",
+          "waveformSha256": "fa7dbd60d3b819d2494542d59cc93799377e721d2090b8a6fc96e5579d472309",
+          "fileSha256": "03802a2d0fac69f9db1ee002c4191cb0a27fb33b6fe47457acfc6988fb723027",
+          "patches": 21,
+          "duration": 3.36,
+          "evaluations": 210,
+          "schedule": [
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "switches": 0,
+          "wer": 0.0,
+          "naturalness": 3.98309063911438,
+          "humanQuality": null,
+          "decisions": []
+        },
+        {
+          "id": "fixed_4",
+          "label": "Fixed 4",
+          "audio": "assets/audio/fb43195e32f0f3642aa555a4b698b5b8bd3f433d3308041742a6f1bcb315d72c.wav",
+          "waveformSha256": "fb43195e32f0f3642aa555a4b698b5b8bd3f433d3308041742a6f1bcb315d72c",
+          "fileSha256": "469b1f287d3b09a7a64d91b361e4d9168656c9727470a64d19c230c9406f63ef",
+          "patches": 25,
+          "duration": 4.0,
+          "evaluations": 100,
+          "schedule": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "switches": 0,
+          "wer": 0.0,
+          "naturalness": 2.8753204345703125,
+          "humanQuality": null,
+          "decisions": []
+        }
+      ]
+    },
+    {
+      "id": "state-holdout-004-104",
+      "promptId": "state-holdout-004",
+      "seed": 104,
+      "text": "She quietly closed the door.",
+      "group": "Frozen unseen prompt",
+      "policies": [
+        {
+          "id": "fixed_32",
+          "label": "Fixed 32",
+          "audio": "assets/audio/bd34cf2d380ff95c85c30c07d3d7cba9ece561afc6e9af128e17c551cb736d33.wav",
+          "waveformSha256": "bd34cf2d380ff95c85c30c07d3d7cba9ece561afc6e9af128e17c551cb736d33",
+          "fileSha256": "194abee779c383ff8af1cc09b8a267e2fdb71a195aef65ae22df6a08f02bee6a",
+          "patches": 11,
+          "duration": 1.76,
+          "evaluations": 352,
+          "schedule": [
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32
+          ],
+          "switches": 0,
+          "wer": 0.0,
+          "naturalness": 3.9184834957122803,
+          "humanQuality": null,
+          "decisions": []
+        },
+        {
+          "id": "adaptive",
+          "label": "Adaptive",
+          "audio": "assets/audio/bd34cf2d380ff95c85c30c07d3d7cba9ece561afc6e9af128e17c551cb736d33.wav",
+          "waveformSha256": "bd34cf2d380ff95c85c30c07d3d7cba9ece561afc6e9af128e17c551cb736d33",
+          "fileSha256": "194abee779c383ff8af1cc09b8a267e2fdb71a195aef65ae22df6a08f02bee6a",
+          "patches": 11,
+          "duration": 1.76,
+          "evaluations": 352,
+          "schedule": [
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32
+          ],
+          "switches": 0,
+          "wer": 0.0,
+          "naturalness": 3.9184834957122803,
+          "humanQuality": null,
+          "decisions": [
+            {
+              "patchIndex": 0,
+              "nfe": 32,
+              "scores": {
+                "4": 0.15762711441161903,
+                "8": 0.19279974855138451,
+                "16": 0.43397734442886843,
+                "32": 0.9420789262732514
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 1,
+              "nfe": 32,
+              "scores": {
+                "4": 0.26561243603569146,
+                "8": 0.17347695863801038,
+                "16": 0.42591555060241176,
+                "32": 0.9339528194926426
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 2,
+              "nfe": 32,
+              "scores": {
+                "4": 0.27197510963985194,
+                "8": 0.18608570501858554,
+                "16": 0.399422293118215,
+                "32": 0.9326853848309735
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 3,
+              "nfe": 32,
+              "scores": {
+                "4": 0.19000119631805198,
+                "8": 0.1753889940325252,
+                "16": 0.4632490563327307,
+                "32": 0.9353816093669652
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 4,
+              "nfe": 32,
+              "scores": {
+                "4": 0.3169923018936993,
+                "8": 0.20711774862569524,
+                "16": 0.4129150550100303,
+                "32": 0.9218834596110089
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 5,
+              "nfe": 32,
+              "scores": {
+                "4": 0.2722985616040126,
+                "8": 0.20427875097909176,
+                "16": 0.45124619996683785,
+                "32": 0.9243097429440593
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 6,
+              "nfe": 32,
+              "scores": {
+                "4": 0.2368297021511241,
+                "8": 0.23341557548404013,
+                "16": 0.4317556981909762,
+                "32": 0.9188476886809386
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 7,
+              "nfe": 32,
+              "scores": {
+                "4": 0.3655159691993019,
+                "8": 0.2006085598739642,
+                "16": 0.447137315765251,
+                "32": 0.9219317760146013
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 8,
+              "nfe": 32,
+              "scores": {
+                "4": 0.5177024712862642,
+                "8": 0.290763948717458,
+                "16": 0.5120693870283795,
+                "32": 0.9232465822731292
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 9,
+              "nfe": 32,
+              "scores": {
+                "4": 0.5488353313384939,
+                "8": 0.40871230197349456,
+                "16": 0.6255969291204712,
+                "32": 0.9169959094437982
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 10,
+              "nfe": 32,
+              "scores": {
+                "4": 0.653348471246379,
+                "8": 0.5388054315199942,
+                "16": 0.7269739592722253,
+                "32": 0.9268007054401038
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            }
+          ]
+        },
+        {
+          "id": "native_default_10",
+          "label": "Native 10",
+          "audio": "assets/audio/00635b596ebc389aa63851922ce749b8c3adaa43bba69072f5aadb899124ba98.wav",
+          "waveformSha256": "00635b596ebc389aa63851922ce749b8c3adaa43bba69072f5aadb899124ba98",
+          "fileSha256": "8ed79225d68cb0349d0b8d20237164846082b520eb58eba9d4033a8d70b6030a",
+          "patches": 11,
+          "duration": 1.76,
+          "evaluations": 110,
+          "schedule": [
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "switches": 0,
+          "wer": 0.0,
+          "naturalness": 4.003754138946533,
+          "humanQuality": null,
+          "decisions": []
+        },
+        {
+          "id": "fixed_4",
+          "label": "Fixed 4",
+          "audio": "assets/audio/5cab484bf831af63792cbb8d727131ad2cf989da9ed464989b00f101985950f2.wav",
+          "waveformSha256": "5cab484bf831af63792cbb8d727131ad2cf989da9ed464989b00f101985950f2",
+          "fileSha256": "39e98bc166b8d9e8be797ad3599a2522081673ddd7e04b5fcfeddf99e5f638f4",
+          "patches": 11,
+          "duration": 1.76,
+          "evaluations": 44,
+          "schedule": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "switches": 0,
+          "wer": 0.0,
+          "naturalness": 4.257599830627441,
+          "humanQuality": null,
+          "decisions": []
+        }
+      ]
+    },
+    {
+      "id": "state-holdout-005-105",
+      "promptId": "state-holdout-005",
+      "seed": 105,
+      "text": "The sixth street shop sells fresh pastries.",
+      "group": "Frozen unseen prompt",
+      "policies": [
+        {
+          "id": "fixed_32",
+          "label": "Fixed 32",
+          "audio": "assets/audio/7b26dd422f7be1831aedc2e0b95959af75255fdbc67e17df855a4cac3818e967.wav",
+          "waveformSha256": "7b26dd422f7be1831aedc2e0b95959af75255fdbc67e17df855a4cac3818e967",
+          "fileSha256": "4647dc9ee57f0ae5599e36ac61dcc892511994475c11a4151852af640bf1c481",
+          "patches": 20,
+          "duration": 3.2,
+          "evaluations": 640,
+          "schedule": [
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32
+          ],
+          "switches": 0,
+          "wer": 0.0,
+          "naturalness": 4.179396152496338,
+          "humanQuality": null,
+          "decisions": []
+        },
+        {
+          "id": "adaptive",
+          "label": "Adaptive",
+          "audio": "assets/audio/7b26dd422f7be1831aedc2e0b95959af75255fdbc67e17df855a4cac3818e967.wav",
+          "waveformSha256": "7b26dd422f7be1831aedc2e0b95959af75255fdbc67e17df855a4cac3818e967",
+          "fileSha256": "4647dc9ee57f0ae5599e36ac61dcc892511994475c11a4151852af640bf1c481",
+          "patches": 20,
+          "duration": 3.2,
+          "evaluations": 640,
+          "schedule": [
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32
+          ],
+          "switches": 0,
+          "wer": 0.0,
+          "naturalness": 4.179396152496338,
+          "humanQuality": null,
+          "decisions": [
+            {
+              "patchIndex": 0,
+              "nfe": 32,
+              "scores": {
+                "4": 0.17338755348022028,
+                "8": 0.22262593740665657,
+                "16": 0.42754325959144107,
+                "32": 0.9339381889813465
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 1,
+              "nfe": 32,
+              "scores": {
+                "4": 0.22991296833848432,
+                "8": 0.22848386589061398,
+                "16": 0.3966656163367772,
+                "32": 0.9235776949026491
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 2,
+              "nfe": 32,
+              "scores": {
+                "4": 0.2224480277370049,
+                "8": 0.24158083873396197,
+                "16": 0.4258659167938155,
+                "32": 0.9164849432123109
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 3,
+              "nfe": 32,
+              "scores": {
+                "4": 0.25533776326306734,
+                "8": 0.241329128059796,
+                "16": 0.41742650609106074,
+                "32": 0.9107123182973808
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 4,
+              "nfe": 32,
+              "scores": {
+                "4": 0.21986688344860328,
+                "8": 0.2210187381249705,
+                "16": 0.4425893389682434,
+                "32": 0.9255454195133654
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 5,
+              "nfe": 32,
+              "scores": {
+                "4": 0.2505813812330549,
+                "8": 0.20466428583708926,
+                "16": 0.4415049085968786,
+                "32": 0.9176605775302709
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 6,
+              "nfe": 32,
+              "scores": {
+                "4": 0.36221596815123064,
+                "8": 0.2391514822964553,
+                "16": 0.4102443073839777,
+                "32": 0.9205403851410415
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 7,
+              "nfe": 32,
+              "scores": {
+                "4": 0.3180696222191053,
+                "8": 0.23737983026140996,
+                "16": 0.4298091585608826,
+                "32": 0.9027246418620226
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 8,
+              "nfe": 32,
+              "scores": {
+                "4": 0.38763565968031716,
+                "8": 0.2652008904026895,
+                "16": 0.404497405612214,
+                "32": 0.9102834147805726
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 9,
+              "nfe": 32,
+              "scores": {
+                "4": 0.3323452600118247,
+                "8": 0.27431445022254136,
+                "16": 0.4345408219849008,
+                "32": 0.9029792251684459
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 10,
+              "nfe": 32,
+              "scores": {
+                "4": 0.40610287147615015,
+                "8": 0.26943073344315804,
+                "16": 0.41507051848558246,
+                "32": 0.9038132162128621
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 11,
+              "nfe": 32,
+              "scores": {
+                "4": 0.3858110004584075,
+                "8": 0.2878358492728519,
+                "16": 0.455161117878044,
+                "32": 0.8952473022339437
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 12,
+              "nfe": 32,
+              "scores": {
+                "4": 0.4758879776548026,
+                "8": 0.3574856647295259,
+                "16": 0.4350307025746561,
+                "32": 0.9107007331259567
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 13,
+              "nfe": 32,
+              "scores": {
+                "4": 0.4332030064851151,
+                "8": 0.3524230576654475,
+                "16": 0.44996441353866096,
+                "32": 0.9092910668925845
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 14,
+              "nfe": 32,
+              "scores": {
+                "4": 0.5001081121513273,
+                "8": 0.37105779480671935,
+                "16": 0.45351381755714715,
+                "32": 0.911652939126672
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 15,
+              "nfe": 32,
+              "scores": {
+                "4": 0.48471173658257666,
+                "8": 0.3449076684106089,
+                "16": 0.4695389455351116,
+                "32": 0.9003785985971412
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 16,
+              "nfe": 32,
+              "scores": {
+                "4": 0.5439191506858786,
+                "8": 0.322750286174788,
+                "16": 0.5219456729920339,
+                "32": 0.8995540579481617
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 17,
+              "nfe": 32,
+              "scores": {
+                "4": 0.6052684984178917,
+                "8": 0.37147372878650103,
+                "16": 0.6455241892723093,
+                "32": 0.9115214614885735
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 18,
+              "nfe": 32,
+              "scores": {
+                "4": 0.7862308138194315,
+                "8": 0.6949762808750922,
+                "16": 0.8038565537495822,
+                "32": 0.9182209918468782
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 19,
+              "nfe": 32,
+              "scores": {
+                "4": 0.8777628863851775,
+                "8": 0.8392244932618724,
+                "16": 0.9006987515126271,
+                "32": 0.9474798672213192
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            }
+          ]
+        },
+        {
+          "id": "native_default_10",
+          "label": "Native 10",
+          "audio": "assets/audio/5e7e815d10d742f2dac7b42b11498b6c08a2fce5364b1e5425118e3e4cc39f44.wav",
+          "waveformSha256": "5e7e815d10d742f2dac7b42b11498b6c08a2fce5364b1e5425118e3e4cc39f44",
+          "fileSha256": "039711dca436f1fdb1c158cf570d80d10f50885be730e450d88dddbb760eae7c",
+          "patches": 19,
+          "duration": 3.04,
+          "evaluations": 190,
+          "schedule": [
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "switches": 0,
+          "wer": 0.0,
+          "naturalness": 3.9225986003875732,
+          "humanQuality": null,
+          "decisions": []
+        },
+        {
+          "id": "fixed_4",
+          "label": "Fixed 4",
+          "audio": "assets/audio/97e8307bf2471b6b707edae4c8ba4160425c61cb949b395b05ff2ae1da51e579.wav",
+          "waveformSha256": "97e8307bf2471b6b707edae4c8ba4160425c61cb949b395b05ff2ae1da51e579",
+          "fileSha256": "256971e7fcfcc584511023617aa181822671602d552983faa2b953d17cb82286",
+          "patches": 19,
+          "duration": 3.04,
+          "evaluations": 76,
+          "schedule": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "switches": 0,
+          "wer": 0.0,
+          "naturalness": 3.4160025119781494,
+          "humanQuality": null,
+          "decisions": []
+        }
+      ]
+    },
+    {
+      "id": "state-holdout-006-106",
+      "promptId": "state-holdout-006",
+      "seed": 106,
+      "text": "Well, that is an unexpected result!",
+      "group": "Frozen unseen prompt",
+      "policies": [
+        {
+          "id": "fixed_32",
+          "label": "Fixed 32",
+          "audio": "assets/audio/70880e98739fb18b86e3d076721cb88eeb4a7e9847418b853ca298075c0f1a7a.wav",
+          "waveformSha256": "70880e98739fb18b86e3d076721cb88eeb4a7e9847418b853ca298075c0f1a7a",
+          "fileSha256": "caf17d41fc7a02127098f65f9cb49dce98f8b4038230286da1d15a7cf02797b4",
+          "patches": 15,
+          "duration": 2.4,
+          "evaluations": 480,
+          "schedule": [
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32
+          ],
+          "switches": 0,
+          "wer": 0.0,
+          "naturalness": 3.2713241577148438,
+          "humanQuality": null,
+          "decisions": []
+        },
+        {
+          "id": "adaptive",
+          "label": "Adaptive",
+          "audio": "assets/audio/70880e98739fb18b86e3d076721cb88eeb4a7e9847418b853ca298075c0f1a7a.wav",
+          "waveformSha256": "70880e98739fb18b86e3d076721cb88eeb4a7e9847418b853ca298075c0f1a7a",
+          "fileSha256": "caf17d41fc7a02127098f65f9cb49dce98f8b4038230286da1d15a7cf02797b4",
+          "patches": 15,
+          "duration": 2.4,
+          "evaluations": 480,
+          "schedule": [
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32,
+            32
+          ],
+          "switches": 0,
+          "wer": 0.0,
+          "naturalness": 3.2713241577148438,
+          "humanQuality": null,
+          "decisions": [
+            {
+              "patchIndex": 0,
+              "nfe": 32,
+              "scores": {
+                "4": 0.14213948110809435,
+                "8": 0.3788226969573179,
+                "16": 0.6004337787139061,
+                "32": 0.9374224427675313
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 1,
+              "nfe": 32,
+              "scores": {
+                "4": 0.21114853921447485,
+                "8": 0.3396285969766133,
+                "16": 0.6007564113369065,
+                "32": 0.9241649390121874
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 2,
+              "nfe": 32,
+              "scores": {
+                "4": 0.19958534461982547,
+                "8": 0.33341072952200285,
+                "16": 0.589092040597532,
+                "32": 0.9255334793800896
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 3,
+              "nfe": 32,
+              "scores": {
+                "4": 0.1393892102007386,
+                "8": 0.3145211093277332,
+                "16": 0.6501530363300447,
+                "32": 0.9417318606411748
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 4,
+              "nfe": 32,
+              "scores": {
+                "4": 0.1874213305932523,
+                "8": 0.27828605437104975,
+                "16": 0.6912403551184493,
+                "32": 0.9297318781190292
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 5,
+              "nfe": 32,
+              "scores": {
+                "4": 0.22177416460867425,
+                "8": 0.3484084405702748,
+                "16": 0.5997880512759565,
+                "32": 0.9014592382554713
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 6,
+              "nfe": 32,
+              "scores": {
+                "4": 0.19957013751785868,
+                "8": 0.3822019263450982,
+                "16": 0.6131595505403615,
+                "32": 0.9099811062317533
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 7,
+              "nfe": 32,
+              "scores": {
+                "4": 0.3016967628961411,
+                "8": 0.43510472425948477,
+                "16": 0.5760288224853631,
+                "32": 0.9042503856149243
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 8,
+              "nfe": 32,
+              "scores": {
+                "4": 0.2729959490867811,
+                "8": 0.39611696865159934,
+                "16": 0.6083445102708502,
+                "32": 0.8917519402304727
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 9,
+              "nfe": 32,
+              "scores": {
+                "4": 0.21964496609582787,
+                "8": 0.36986692158394324,
+                "16": 0.6726543480254267,
+                "32": 0.9081922237507465
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 10,
+              "nfe": 32,
+              "scores": {
+                "4": 0.3324003423860445,
+                "8": 0.4007500514603872,
+                "16": 0.6149736910373549,
+                "32": 0.8898784921978292
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 11,
+              "nfe": 32,
+              "scores": {
+                "4": 0.5272957487807873,
+                "8": 0.4679951413871591,
+                "16": 0.6486760982429001,
+                "32": 0.9028938805477732
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 12,
+              "nfe": 32,
+              "scores": {
+                "4": 0.4399578728348637,
+                "8": 0.5177567248043097,
+                "16": 0.7168918390473064,
+                "32": 0.885892599673921
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 13,
+              "nfe": 32,
+              "scores": {
+                "4": 0.6557944954086103,
+                "8": 0.7081244642028867,
+                "16": 0.8310928888481942,
+                "32": 0.9037555000422101
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            },
+            {
+              "patchIndex": 14,
+              "nfe": 32,
+              "scores": {
+                "4": 0.6599122943190735,
+                "8": 0.7166437925916639,
+                "16": 0.8285155749960853,
+                "32": 0.9021873025521034
+              },
+              "outsideRange": false,
+              "reason": "No supported budget meets the experimental threshold; use reference NFE 32."
+            }
+          ]
+        },
+        {
+          "id": "native_default_10",
+          "label": "Native 10",
+          "audio": "assets/audio/b901e0883209b21bbd9042637e0d6b9ee6bd80b6b1047ab6f04b5a921fa80d2b.wav",
+          "waveformSha256": "b901e0883209b21bbd9042637e0d6b9ee6bd80b6b1047ab6f04b5a921fa80d2b",
+          "fileSha256": "3d76faeb4c7c1a143c3aa10a43c9df04235278d273b3bfde64960ed6ff967f9f",
+          "patches": 13,
+          "duration": 2.08,
+          "evaluations": 130,
+          "schedule": [
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "switches": 0,
+          "wer": 0.0,
+          "naturalness": 3.2654151916503906,
+          "humanQuality": null,
+          "decisions": []
+        },
+        {
+          "id": "fixed_4",
+          "label": "Fixed 4",
+          "audio": "assets/audio/fba4fa02f6a985c1bde179ee792e00d8863423d4c4a5af18a67a4abd5b205c8e.wav",
+          "waveformSha256": "fba4fa02f6a985c1bde179ee792e00d8863423d4c4a5af18a67a4abd5b205c8e",
+          "fileSha256": "ee549cedefef21ec01668994c297563afefad469c1a7437cf8ad8d894c09304d",
+          "patches": 13,
+          "duration": 2.08,
+          "evaluations": 52,
+          "schedule": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "switches": 0,
+          "wer": 0.0,
+          "naturalness": 2.495781898498535,
+          "humanQuality": null,
+          "decisions": []
+        }
+      ]
+    }
+  ]
+}
