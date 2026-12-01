@@ -59,7 +59,7 @@ function selectCase(id, {updateUrl = true} = {}) {
   state.current = selected;
   $("example-select").value = id;
   document.querySelectorAll(".example-button").forEach((button) => button.setAttribute("aria-pressed", String(button.dataset.example === id)));
-  $("case-tags").innerHTML = `<span>${escaped(selected.group)}</span><span>Seed ${selected.seed}</span><span>Human quality: unreviewed</span>`;
+  $("case-tags").innerHTML = `<span>Seed ${selected.seed}</span><span>Human quality: unreviewed</span>`;
   $("case-text").textContent = selected.text;
   $("case-caption").textContent = "Matched prompt, checkpoint and initial seed";
   $("audio-grid").innerHTML = selected.policies.map(audioCard).join("");
@@ -120,7 +120,7 @@ async function init() {
     state.data = await response.json();
     validate(state.data);
     $("example-select").innerHTML = state.data.cases.map((item) => `<option value="${escaped(item.id)}">${escaped(item.text)}</option>`).join("");
-    $("example-list").innerHTML = state.data.cases.map((item) => `<button type="button" class="example-button" data-example="${escaped(item.id)}" aria-pressed="false"><span>${escaped(item.text)}</span><small>${escaped(item.group)}</small></button>`).join("");
+    $("example-list").innerHTML = state.data.cases.map((item) => `<button type="button" class="example-button" data-example="${escaped(item.id)}" aria-pressed="false"><span>${escaped(item.text)}</span></button>`).join("");
     $("example-select").addEventListener("change", (event) => selectCase(event.target.value));
     $("example-list").addEventListener("click", (event) => {const button = event.target.closest("[data-example]"); if (button) selectCase(button.dataset.example);});
     $("patch-timeline").addEventListener("click", (event) => {const button = event.target.closest("[data-patch]"); if (button) renderPatch(Number(button.dataset.patch));});
